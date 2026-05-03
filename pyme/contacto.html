@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto | Mi Pyme Creativa</title>
+
+<style>
+:root{
+  --primary:#ff4d6d;
+  --secondary:#ff758f;
+  --dark:#1f1f1f;
+  --light:#f5f7fb;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#eef2f3,#dfe9f3);
+  color:#333;
+}
+
+/* HEADER */
+.header{
+  background: linear-gradient(45deg,var(--primary),var(--secondary));
+  color:white;
+  text-align:center;
+  padding:50px 20px;
+}
+
+.header h1{
+  font-size:2.5rem;
+}
+
+.header p{
+  opacity:0.9;
+}
+
+/* NAV BOTONES */
+.hero{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  margin-top:-20px;
+}
+
+.btn{
+  text-decoration:none;
+  padding:12px 25px;
+  border-radius:30px;
+  background:white;
+  color:var(--primary);
+  font-weight:bold;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:var(--primary);
+  color:white;
+  transform:translateY(-3px);
+}
+
+/* FORM */
+.container{
+  max-width:600px;
+  margin:40px auto;
+  padding:40px;
+  border-radius:20px;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.container h2{
+  text-align:center;
+  margin-bottom:25px;
+  color:var(--primary);
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+input, textarea{
+  padding:15px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  font-size:1rem;
+}
+
+input:focus, textarea:focus{
+  border-color:var(--primary);
+  box-shadow:0 0 10px rgba(255,77,109,0.3);
+}
+
+button{
+  padding:15px;
+  border:none;
+  border-radius:30px;
+  background: linear-gradient(45deg,var(--primary),var(--secondary));
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-3px);
+}
+
+/* REDES */
+.redes{
+  text-align:center;
+  margin-top:30px;
+}
+
+.instagram{
+  display:inline-block;
+  margin-top:10px;
+  padding:12px 25px;
+  background: linear-gradient(45deg,#E1306C,#ff7a00);
+  color:white;
+  border-radius:30px;
+  text-decoration:none;
+}
+
+/* FOOTER PRO */
+.footer{
+  background:#1f1f1f;
+  color:white;
+  margin-top:50px;
+}
+
+.footer-container{
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  flex-wrap:wrap;
+  padding:40px 20px;
+  gap:20px;
+}
+
+.footer-box{
+  flex:1;
+  min-width:200px;
+}
+
+.footer-box h3{
+  color:var(--secondary);
+  margin-bottom:10px;
+}
+
+.footer-box a,
+.footer-box p{
+  color:#ccc;
+  text-decoration:none;
+  display:block;
+  margin-bottom:5px;
+}
+
+.footer-bottom{
+  text-align:center;
+  padding:15px;
+  background:#111;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  .container{
+    margin:20px;
+    padding:25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+  <h1>📩 Contáctanos</h1>
+  <p>Estamos aquí para ayudarte 💖</p>
+</header>
+
+<div class="hero">
+  <a href="index.html" class="btn">Inicio</a>
+  <a href="productos.html" class="btn">Productos</a>
+</div>
+
+<div class="container">
+  <h2>Envíanos un mensaje</h2>
+
+  <form action="https://formsubmit.co/marcelitosept.13@gmail.com" method="POST">
+
+    <input type="text" name="nombre" placeholder="Tu nombre" required>
+    <input type="email" name="email" placeholder="Tu correo" required>
+    <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_subject" value="Nuevo mensaje desde tu web">
+    <input type="hidden" name="_next" value="gracias.html">
+
+    <button type="submit">Enviar mensaje</button>
+  </form>
+
+  <div class="redes">
+    <p>O contáctanos por Instagram</p>
+    <a href="https://instagram.com/momentosunicos.pyme" target="_blank" class="instagram">
+      📸 Ir a Instagram
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>Mi Pyme Creativa</h3>
+      <p>Recuerdos únicos personalizados</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Navegación</h3>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contacto</h3>
+      <p>📩 momentosunicos.pyme@gmail.com</p>
+      <p>📸 @momentosunicos.pyme</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Marcelo Carrasco R. Productor
+  </div>
+</footer>
+
+</body>
+</html>

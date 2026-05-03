@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Pyme Creativa</title>
+
+<style>
+:root{
+  --primary:#ff4d6d;
+  --secondary:#ff758f;
+  --dark:#1f1f1f;
+  --light:#f5f7fb;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',Arial,sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#eef2f3,#dfe9f3);
+  color:#333;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(45deg,var(--primary),var(--secondary));
+  color:white;
+  padding:40px 20px;
+  text-align:center;
+}
+
+.logo{
+  width:120px;
+}
+
+.hero h1{
+  font-size:2.5rem;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:12px 25px;
+  background:white;
+  color:var(--primary);
+  border-radius:30px;
+  text-decoration:none;
+}
+
+/* SERVICIOS */
+.servicios{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:20px;
+  padding:50px 20px;
+}
+
+.servicio{
+  background:white;
+  width:260px;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* INFO */
+.info{
+  text-align:center;
+  padding:60px 20px;
+  background:white;
+  margin:20px;
+  border-radius:15px;
+}
+
+/* RESEÑAS */
+.reseñas{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.carousel{
+  overflow:hidden;
+  max-width:1000px;
+  margin:auto;
+}
+
+.track{
+  display:flex;
+  gap:20px;
+  transition:0.5s;
+}
+
+.card{
+  min-width:250px;
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card img{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.estrellas{
+  color:var(--primary);
+}
+
+.form-reseña{
+  max-width:400px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  margin-top:30px;
+}
+
+.form-reseña input,
+.form-reseña textarea,
+.form-reseña select{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+.form-reseña button{
+  background:var(--primary);
+  color:white;
+  padding:12px;
+  border:none;
+  border-radius:20px;
+}
+
+/* FOOTER */
+.footer{
+  background:#1f1f1f;
+  color:white;
+  margin-top:40px;
+}
+
+.footer-container{
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  flex-wrap:wrap;
+  padding:40px 20px;
+  gap:20px;
+}
+
+.footer-box{
+  flex:1;
+  min-width:200px;
+}
+
+.footer-box h3{
+  color:var(--secondary);
+}
+
+.footer-box a{
+  display:block;
+  color:#ccc;
+  text-decoration:none;
+}
+
+.footer-bottom{
+  text-align:center;
+  padding:15px;
+  background:#111;
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+<img src="img/logo.pyme-removebg-preview.png" class="logo">
+<div class="hero">
+<h1>✨ Mi Pyme Creativa</h1>
+<p>Transformamos tus ideas en recuerdos únicos 💖</p>
+<a href="productos.html" class="btn">Explorar</a>
+</div>
+</header>
+
+<section class="servicios">
+<div class="servicio">🖼️ Cuadros personalizados</div>
+<div class="servicio">🕯️ Velas decorativas</div>
+<div class="servicio">🎁 Regalos especiales</div>
+</section>
+
+<section class="info">
+<h2>¿Por qué elegirnos?</h2>
+<p>Productos personalizados con amor y calidad.</p>
+</section>
+
+<!-- RESEÑAS -->
+<section class="reseñas">
+<h2>💬 Opiniones</h2>
+
+<div class="carousel">
+<div class="track" id="track"></div>
+</div>
+
+<form id="formReseña" class="form-reseña">
+<input type="email" id="correo" placeholder="Correo" required>
+<textarea id="comentario" placeholder="Comentario" required></textarea>
+
+<select id="estrellas">
+<option value="5">⭐⭐⭐⭐⭐</option>
+<option value="4">⭐⭐⭐⭐</option>
+<option value="3">⭐⭐⭐</option>
+<option value="2">⭐⭐</option>
+<option value="1">⭐</option>
+</select>
+
+<input type="file" id="foto">
+<button>Enviar</button>
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="footer-container">
+
+<div class="footer-box">
+<h3>Mi Pyme Creativa</h3>
+<p>Recuerdos únicos personalizados</p>
+</div>
+
+<div class="footer-box">
+<h3>Navegación</h3>
+<a href="index.html">Inicio</a>
+<a href="productos.html">Productos</a>
+<a href="contacto.html">Contacto</a>
+</div>
+
+<div class="footer-box">
+<h3>Contacto</h3>
+<p>📩 momentosunicos.pyme@gmail.com</p>
+<p>📸 @momentosunicos.pyme</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 Marcelo Carrasco R. Productor
+</div>
+</footer>
+
+<script>
+let reseñas = JSON.parse(localStorage.getItem("reseñas")) || [];
+const track = document.getElementById("track");
+
+function render(){
+track.innerHTML="";
+reseñas.forEach(r=>{
+track.innerHTML+=`
+<div class="card">
+<img src="${r.foto}">
+<p>${r.correo}</p>
+<div class="estrellas">${"⭐".repeat(r.estrellas)}</div>
+<p>${r.comentario}</p>
+</div>`;
+});
+}
+render();
+
+document.getElementById("formReseña").onsubmit=e=>{
+e.preventDefault();
+
+const reader=new FileReader();
+const file=document.getElementById("foto").files[0];
+
+reader.onload=()=>{
+reseñas.push({
+correo:correo.value,
+comentario:comentario.value,
+estrellas:estrellas.value,
+foto:reader.result||"https://via.placeholder.com/80"
+});
+localStorage.setItem("reseñas",JSON.stringify(reseñas));
+render();
+e.target.reset();
+};
+
+if(file) reader.readAsDataURL(file);
+else reader.onload();
+};
+
+// carrusel
+let i=0;
+setInterval(()=>{
+if(reseñas.length>5){
+i++;
+if(i>reseñas.length-3) i=0;
+track.style.transform=`translateX(-${i*270}px)`;
+}
+},3000);
+</script>
+
+</body>
+</html>
